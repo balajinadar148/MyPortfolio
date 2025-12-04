@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Balaji | Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css" />
+    <script defer src="/js/script.js"></script>
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Folio</h2>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-container">
+
+            <!-- Hero Image -->
+            <div class="hero-img">
+                <img src="assets/img/balaji1.JPG" alt="Balaji's photo" />
+            </div>
+
+            <!-- HERO TEXT -->
+            <div class="hero-text">
+                <h2 class="fade-in">Hey... I am Balaji</h2>
+                <h1 class="typing-container fade-in">I am <span class="typing"></span></h1>
+                <p class="fade-in">
+                    Passionate developer eager to build modern web solutions. Currently exploring innovative
+                    technologies and seeking to contribute my skills through engaging projects.
+                </p>
+
+                <!-- BUTTONS -->
+                <div class="buttons fade-in">
+                    <!-- Download CV ( FIXED ) -->
+                    <a href="assets/pdf/BalajiResume.pdf" download class="download-btn">Download CV</a>
+
+                    <button onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+                        Hire Me
+                    </button>
+                </div>
+
+                <!-- SOCIAL -->
+                <div class="social fade-in">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="projects" id="projects">
+        <h2>Projects</h2>
+        <div class="project-list">
+            <div class="project-card">
+                <h3>Project One</h3>
+                <p>Interactive UI built with modern CSS animations and responsive layouts.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project Two</h3>
+                <p>Dynamic web app showcasing JavaScript API integrations and custom effects.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project Three</h3>
+                <p>Minimalistic design portfolio highlighting clean code and UX principles.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
+
+        <!-- FORMSUBMIT WORKING FORM -->
+        <form action="https://formsubmit.co/balajinadar148@gmail.com" method="POST">
+
+            <input type="hidden" name="_captcha" value="false">
+
+            <!-- SUCCESS PAGE (YOU CAN UPDATE THE URL LATER) -->
+            <input type="hidden" name="_next" value="https://balaji.netlify.app/success.html">
+
+            <input type="text" name="name" placeholder="Your Name" required />
+            <input type="email" name="email" placeholder="Your Email" required />
+            <textarea name="message" placeholder="Your Message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Balaji. All Rights Reserved.</p>
+    </footer>
+
+</body>
+
+</html>
